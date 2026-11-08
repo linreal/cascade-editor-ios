@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CascadeEditor",
-            url: "https://github.com/linreal/cascade-editor/releases/download/v1.10.0/CascadeEditor.xcframework.zip",
-            checksum: "354faa91c50e6033f31a7dd8fe3627836e383f91a905e41512a13eb1c57b167e"
+            url: "https://github.com/linreal/cascade-editor/releases/download/v1.10.1/CascadeEditor.xcframework.zip",
+            checksum: "30d998cee082c6f5b083ef7fb68f5be5aa6cf88d10a3476576fb1fc1074caef3"
         ),
     ]
 )
